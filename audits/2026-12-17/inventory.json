@@ -1,0 +1,387 @@
+{
+  "edition": "public",
+  "auditDate": "2026-12-17",
+  "status": "[CONFIRMED]",
+  "scope": "Aggregates describe the local audit. Private paths, identifiers, source listings, raw configuration, original file hashes and raw logs are omitted.",
+  "observedTotals": {
+    "paths": 52533,
+    "checksums": 27582,
+    "custom": 1619,
+    "customHashed": 1335,
+    "indexedImplementations": 349,
+    "implementationPaths": 594,
+    "pluginFamilies": 7,
+    "readIssues": 0
+  },
+  "categoryCounts": {
+    "External tools": 56,
+    "Installed suite": 13583,
+    "Certificate metadata": 15,
+    "OBS distribution": 2309,
+    "Third-party plugin": 74,
+    "Fly source tree": 310,
+    "Shortcut": 54,
+    "Startup": 3,
+    "Cache metadata": 169,
+    "Log": 64,
+    "Other install material": 39,
+    "External presets": 636,
+    "Work copies": 153,
+    "Concat settings": 2,
+    "IPC metadata": 5,
+    "Historical": 118,
+    "OBS settings": 19,
+    "OBS plugin settings": 8,
+    "Live scripts": 9,
+    "Event history": 62,
+    "Archive": 714,
+    "Profiler": 10,
+    "Project notes": 2,
+    "Desktop file": 12,
+    "Operator tools": 5,
+    "Camera and wall assets": 22,
+    "Search candidate": 305,
+    "Wall archive": 1202,
+    "Wall settings": 1,
+    "DJI integration": 6,
+    "Overlay assets": 12,
+    "Looking Glass source": 132,
+    "Sports Replay project": 123,
+    "Build dependencies": 32237,
+    "Production pack": 62
+  },
+  "obs": {
+    "version": "33.0.1",
+    "canvas": [
+      1920,
+      1080
+    ],
+    "output": [
+      1920,
+      1080
+    ],
+    "fps": 60,
+    "format": "NV12",
+    "color": "Rec. 709 partial",
+    "audio": {
+      "sampleRate": 48000,
+      "channels": 2,
+      "primaryTrack": 1,
+      "desktopOnlyOnPrimaryTrack": true,
+      "micOffsetMs": -354
+    },
+    "encoder": {
+      "codec": "NVENC H.264",
+      "rateControl": "CBR",
+      "kbps": 6000,
+      "keyIntervalSeconds": 2,
+      "preset": "P2",
+      "tune": "HQ",
+      "bFrames": 2,
+      "multipass": false,
+      "lookahead": false,
+      "adaptiveQuantization": false
+    },
+    "recording": {
+      "format": "hybrid MP4",
+      "sharedStreamEncoder": true
+    },
+    "nativeReplay": {
+      "seconds": 63,
+      "limitMB": 512
+    }
+  },
+  "collections": [
+    {
+      "collection": "primary",
+      "sceneCount": 4,
+      "serializedItems": 25,
+      "audioAndFilterRows": 25,
+      "nonemptyBindings": 12,
+      "registeredScripts": 4,
+      "savedProjectors": 0
+    },
+    {
+      "collection": "alternate",
+      "sceneCount": 5,
+      "serializedItems": 26,
+      "audioAndFilterRows": 25,
+      "nonemptyBindings": 8,
+      "registeredScripts": 1,
+      "savedProjectors": 0
+    }
+  ],
+  "loadedPlugins": [
+    {
+      "name": "Move Transition",
+      "version": "3.2.1",
+      "versionEvidence": "module or log"
+    },
+    {
+      "name": "Fly Scoreboard",
+      "version": "5.1.0",
+      "versionEvidence": "module or log"
+    },
+    {
+      "name": "Aitum Multistream",
+      "version": "1.0.9",
+      "versionEvidence": "module or log"
+    },
+    {
+      "name": "Replay Source",
+      "version": "1.8.2",
+      "versionEvidence": "module or log"
+    },
+    {
+      "name": "DroidCam",
+      "version": "2.5.1",
+      "versionEvidence": "installed product"
+    },
+    {
+      "name": "LensLink",
+      "version": "1.17.1-beta.4",
+      "versionEvidence": "module or log"
+    },
+    {
+      "name": "Sports Replay",
+      "version": "1.3.0",
+      "versionEvidence": "module or log"
+    }
+  ],
+  "customComponents": [
+    {
+      "component": "camera-replays.lua",
+      "role": "Visible camera buffers and wall transport",
+      "primaryRegistration": "frontend",
+      "alternateRegistration": "no direct registration",
+      "lines": 475
+    },
+    {
+      "component": "court.lua",
+      "role": "Clean switched capture and scoreboard visibility",
+      "primaryRegistration": "helper",
+      "alternateRegistration": "no direct registration",
+      "lines": 275
+    },
+    {
+      "component": "dji-reconnect.lua",
+      "role": "Camera receiver recovery",
+      "primaryRegistration": "frontend",
+      "alternateRegistration": "no direct registration",
+      "lines": 74
+    },
+    {
+      "component": "replay-power.lua",
+      "role": "Auxiliary capture power guard",
+      "primaryRegistration": "helper",
+      "alternateRegistration": "no direct registration",
+      "lines": 54
+    },
+    {
+      "component": "replay-second-display.lua",
+      "role": "Replay buffer, approval and projector bridge",
+      "primaryRegistration": "frontend",
+      "alternateRegistration": "frontend",
+      "lines": 427
+    },
+    {
+      "component": "replay-zoom.lua",
+      "role": "Linked wall crop",
+      "primaryRegistration": "frontend",
+      "alternateRegistration": "no direct registration",
+      "lines": 104
+    },
+    {
+      "component": "ReplayControl.cs",
+      "role": "WPF operator logic",
+      "lines": 1319
+    },
+    {
+      "component": "ReplayControl.xaml",
+      "role": "WPF interface layout",
+      "lines": 180
+    },
+    {
+      "component": "ReplayControl.exe",
+      "role": "Desktop replay controller"
+    }
+  ],
+  "replay": {
+    "cleanFeeds": 1,
+    "maximumDeviceFeeds": 3,
+    "perAuxiliaryHistorySeconds": 63,
+    "perAuxiliaryLimitMB": 128,
+    "cleanKbps": 5500,
+    "cameraKbps": 5000,
+    "periodBetweenCameraStartsSeconds": 1,
+    "pauseAuxiliaryAtOrBelowWatts": 10,
+    "selectionSeconds": [
+      30,
+      45,
+      60
+    ],
+    "playbackPercent": [
+      25,
+      50,
+      75,
+      100
+    ],
+    "zoomRange": [
+      1,
+      4
+    ],
+    "sampleVideoSeconds": [
+      61.183333,
+      62.7
+    ]
+  },
+  "logCounters": [
+    {
+      "orderNewestFirst": 1,
+      "lines": 562,
+      "encoderBlocks": 7,
+      "directShowBlocks": 0,
+      "phoneVideoConfigs": 0,
+      "audioRestartMessages": 0,
+      "reconnectMessages": 0,
+      "nvencErrorsMatched": 0,
+      "writeErrorsMatched": 0,
+      "luaFailuresMatched": 0
+    },
+    {
+      "orderNewestFirst": 2,
+      "lines": 221396,
+      "encoderBlocks": 34,
+      "directShowBlocks": 1,
+      "phoneVideoConfigs": 4,
+      "audioRestartMessages": 205458,
+      "reconnectMessages": 8,
+      "nvencErrorsMatched": 0,
+      "writeErrorsMatched": 0,
+      "luaFailuresMatched": 0
+    },
+    {
+      "orderNewestFirst": 3,
+      "lines": 2464,
+      "encoderBlocks": 20,
+      "directShowBlocks": 1,
+      "phoneVideoConfigs": 2,
+      "audioRestartMessages": 1543,
+      "reconnectMessages": 0,
+      "nvencErrorsMatched": 0,
+      "writeErrorsMatched": 0,
+      "luaFailuresMatched": 0
+    },
+    {
+      "orderNewestFirst": 4,
+      "lines": 1509,
+      "encoderBlocks": 18,
+      "directShowBlocks": 1,
+      "phoneVideoConfigs": 2,
+      "audioRestartMessages": 711,
+      "reconnectMessages": 0,
+      "nvencErrorsMatched": 0,
+      "writeErrorsMatched": 0,
+      "luaFailuresMatched": 0
+    },
+    {
+      "orderNewestFirst": 5,
+      "lines": 11463,
+      "encoderBlocks": 41,
+      "directShowBlocks": 1,
+      "phoneVideoConfigs": 3,
+      "audioRestartMessages": 9638,
+      "reconnectMessages": 0,
+      "nvencErrorsMatched": 0,
+      "writeErrorsMatched": 0,
+      "luaFailuresMatched": 0
+    },
+    {
+      "orderNewestFirst": 6,
+      "lines": 4285,
+      "encoderBlocks": 0,
+      "directShowBlocks": 1,
+      "phoneVideoConfigs": 5,
+      "audioRestartMessages": 3612,
+      "reconnectMessages": 0,
+      "nvencErrorsMatched": 0,
+      "writeErrorsMatched": 0,
+      "luaFailuresMatched": 0
+    },
+    {
+      "orderNewestFirst": 7,
+      "lines": 2116,
+      "encoderBlocks": 15,
+      "directShowBlocks": 3,
+      "phoneVideoConfigs": 3,
+      "audioRestartMessages": 1107,
+      "reconnectMessages": 0,
+      "nvencErrorsMatched": 0,
+      "writeErrorsMatched": 0,
+      "luaFailuresMatched": 0
+    },
+    {
+      "orderNewestFirst": 8,
+      "lines": 447,
+      "encoderBlocks": 0,
+      "directShowBlocks": 0,
+      "phoneVideoConfigs": 0,
+      "audioRestartMessages": 0,
+      "reconnectMessages": 0,
+      "nvencErrorsMatched": 0,
+      "writeErrorsMatched": 0,
+      "luaFailuresMatched": 0
+    },
+    {
+      "orderNewestFirst": 9,
+      "lines": 752,
+      "encoderBlocks": 12,
+      "directShowBlocks": 0,
+      "phoneVideoConfigs": 0,
+      "audioRestartMessages": 0,
+      "reconnectMessages": 0,
+      "nvencErrorsMatched": 0,
+      "writeErrorsMatched": 0,
+      "luaFailuresMatched": 0
+    },
+    {
+      "orderNewestFirst": 10,
+      "lines": 184954,
+      "encoderBlocks": 28,
+      "directShowBlocks": 5,
+      "phoneVideoConfigs": 7,
+      "audioRestartMessages": 172342,
+      "reconnectMessages": 13,
+      "nvencErrorsMatched": 0,
+      "writeErrorsMatched": 0,
+      "luaFailuresMatched": 0
+    }
+  ],
+  "logCountersNote": "Pattern counts are per log. Zero matches do not guarantee absence of a problem. Overlapping outputs can count the same stall.",
+  "findings": [
+    {
+      "status": "[CONFIRMED]",
+      "observation": "Wall scene missing after deletion and only one active display observed"
+    },
+    {
+      "status": "[CONFIRMED]",
+      "observation": "Renamed side scenes no longer match Lua discovery names"
+    },
+    {
+      "status": "[CONFIRMED]",
+      "observation": "DirectShow startup failure recorded"
+    },
+    {
+      "status": "[CONFIRMED]",
+      "observation": "Separate rendering, encoding, network and audio restart counters observed"
+    },
+    {
+      "status": "[RUNTIME-ONLY]",
+      "observation": "Physical wall picture, camera delivery and sustained concurrent outputs need private validation"
+    },
+    {
+      "status": "[UNKNOWN]",
+      "observation": "Single cause for observed losses and source-to-binary equivalence unresolved"
+    }
+  ]
+}
